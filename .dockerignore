@@ -1,0 +1,54 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# IDE
+.idea
+.vscode
+*.swp
+*.swo
+
+# Docs and examples (optional, remove if you want them in image)
+# GUIDE_RU.md
+# QUICK_REFERENCE.md
+# START_HERE.md
+# examples/
+
+# Runtime and cache
+frontend/runtime/*
+backend/runtime/*
+console/runtime/*
+!frontend/runtime/.gitkeep
+!backend/runtime/.gitkeep
+!console/runtime/.gitkeep
+
+# Assets (will be generated)
+frontend/web/assets/*
+backend/web/assets/*
+!frontend/web/assets/.gitkeep
+!backend/web/assets/.gitkeep
+
+# Tests
+frontend/tests
+backend/tests
+common/tests
+codeception.yml
+codeception.dist.yml
+phpunit.xml
+phpunit.xml.dist
+
+# Env and local overrides (keep defaults in image)
+.env
+.env.*
+!.env.example
+
+# Misc
+*.md
+!README.md
+Dockerfile
+docker-compose*.yml
+.dockerignore
+
+# Vendor — ставится внутри образа
+vendor/
